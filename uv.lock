@@ -826,7 +826,7 @@ unit = [
 
 [package.metadata]
 requires-dist = [
-    { name = "ops", specifier = "==3.10.0" },
+    { name = "ops", specifier = "==3.10.1" },
     { name = "pydantic", specifier = "==2.14.4" },
     { name = "requests", specifier = "==2.34.2" },
     { name = "tenacity", specifier = "==9.2.1" },
@@ -1158,16 +1158,16 @@ wheels = [
 
 [[package]]
 name = "ops"
-version = "3.10.0"
+version = "3.10.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "opentelemetry-api" },
     { name = "pyyaml" },
     { name = "websocket-client" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5f/00/20efda08eae1900457e841054b5ae663b3ae858c700d0f3493244ccc97ce/ops-3.10.0.tar.gz", hash = "sha256:f7cc8fc426bab5c76b29589c3385936f2d37b8701ab7ae65dd47b0f31fa54364", size = 436231, upload-time = "2026-11-20T05:52:52.8Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/d1/162c2ae983930c3265d5b71b29d1b52bd1e88f71fde1838147ebbf24937e/ops-3.10.1.tar.gz", hash = "sha256:47b115808a07b947c7c371fab5dd2d0f55b173a294c66130a550925e9c36b93b", size = 445577, upload-time = "2026-12-04T04:20:47.169Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/78/b9/4a3abd0f12873f32d15a9202d555a19062877aa96f50ab81eab9070ec8c4/ops-3.10.0-py3-none-any.whl", hash = "sha256:4bc09721235c9ef3a1a4e258e67dc6129e0ed633236dbcfa63fb8470aaaa999c", size = 225157, upload-time = "2026-11-20T05:52:49.375Z" },
+    { url = "https://files.pythonhosted.org/packages/70/2c/4e8502e7c65a2c6e61110026be2baf7bf20eb2ef4c05d84570c357a9e6d2/ops-3.10.1-py3-none-any.whl", hash = "sha256:0897469b92555ca5aae479559e125fe2dea78c2b091e0c05e2341c7875695ac9", size = 229290, upload-time = "2026-12-04T04:20:43.35Z" },
 ]
 
 [[package]]
