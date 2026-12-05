@@ -18,6 +18,6 @@ on:
 
 jobs:
   terraform-release:
-    uses: canonical/operator-workflows/.github/workflows/terraform_modules_release.yaml@3046da45237aa86dcdcd83c299e1380842b473cc  # main
+    uses: canonical/operator-workflows/.github/workflows/terraform_modules_release.yaml@9c7b69ac6378ef7f11ea8dd4a13cc5e7e1014340  # main
     permissions:
       contents: write
