@@ -24,7 +24,7 @@ permissions:
 jobs:
   terraform-docs:
     name: Update Terraform documentation
-    uses: canonical/operator-workflows/.github/workflows/generate_terraform_docs.yaml@aac08ac1e40dfd4f7e22e0c3bbbab1b278f46986  # main
+    uses: canonical/operator-workflows/.github/workflows/generate_terraform_docs.yaml@d6475f2b2fcc585a433000022f479cb7e8805a32  # main
     secrets: inherit
     with:
       terraform-directory: terraform/charm
