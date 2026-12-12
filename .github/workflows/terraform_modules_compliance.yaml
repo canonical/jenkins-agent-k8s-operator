@@ -12,6 +12,6 @@ on:
 
 jobs:
   terraform-compliance:
-    uses: canonical/operator-workflows/.github/workflows/terraform_modules_compliance.yaml@37d2508380eb05199e8e61c6ec2b966e94c18567  # main
+    uses: canonical/operator-workflows/.github/workflows/terraform_modules_compliance.yaml@9d15b03256c647ab80fccffbb376cc1f8fbd4845  # main
     with:
       terraform-directories: '["terraform/charm"]'
